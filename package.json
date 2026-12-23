@@ -1,0 +1,9 @@
+{
+  "name": "pipeline",
+  "version": "1.0.0",
+  "description": "Simple Node.js app for GitHub Actions Docker CI/CD",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  }
+}
